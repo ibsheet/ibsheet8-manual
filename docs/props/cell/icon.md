@@ -27,7 +27,7 @@
 |`[비공개]` `Expand`|접음/펼침 기능을 사용하기 위한 버튼이 표시됩니다.|
 !-->
 
-*[IconWidth](../col/icon-width) 속성을 통해 아이콘 영역의 넓이를 설정할 수 있습니다.<br/>아이콘을 클릭시 [onIconClick](/docs/events/on-icon-click)이벤트가 호출됩니다.<br/>`"Clear"`나 `"Check"`로 설정하면 [OnClickSide](/docs/props/event/on-click-side) 이벤트만 호출합니다.*
+*[IconWidth](/docs/props/col/icon-width) 속성을 통해 아이콘 영역의 넓이를 설정할 수 있습니다.<br/>아이콘을 클릭시 [onIconClick](/docs/events/on-icon-click)이벤트가 호출됩니다.<br/>`"Clear"`나 `"Check"`로 설정하면 [OnClickSide](/docs/props/event/on-click-side) 이벤트만 호출합니다.*
 
 
 ### Example
@@ -63,8 +63,8 @@ sheet.refreshCell({row:ROW, col:"CLS"});
 - [IconWidth cell](./icon-width)
 - [Button cell](./button)
 - [Checked cell](/docs/props/cell/checked)
-- [Icon col](../col/icon)
-- [IconWidth col](../col/icon-width)
+- [Icon col](/docs/props/col/icon)
+- [IconWidth col](/docs/props/col/icon-width)
 - [setIconCheck method](/docs/funcs/core/set-icon-check)
 
 

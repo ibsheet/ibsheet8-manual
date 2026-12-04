@@ -29,7 +29,7 @@
 
 ### Read More
 - [Icon cell](./icon)
-- [IconWidth col](../col/icon-width)
+- [IconWidth col](/docs/props/col/icon-width)
 
 
 ### Since

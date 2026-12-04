@@ -8,7 +8,7 @@
 >
 > `Date`인 경우 [SpinnerField](./spinner-field)에 `y`, `M`, `d`, `H`, `m`, `s` 중 하나를 지정해 증감 단위(년/월/일/시/분/초)를 설정할 수 있습니다. 지정하지 않으면 `d`(일)가 기본값입니다.
 >
-> `제약사항` [EditMaskFunc](../cfg/edit-mask-func)가 적용된 열에서는 동작하지 않습니다.
+> `제약사항` [EditMaskFunc](/docs/props/cfg/edit-mask-func)가 적용된 열에서는 동작하지 않습니다.
 
 ### Type
 `boolean`

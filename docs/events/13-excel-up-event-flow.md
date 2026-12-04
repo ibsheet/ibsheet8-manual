@@ -9,11 +9,14 @@
 
 [onSelectFile](/docs/events/on-select-file) → 파일 전송/파싱 → [onReceiveData](/docs/events/on-receive-data) → [onImportFinish](/docs/events/on-import-finish) → [onDataLoad](/docs/events/on-data-load) → [onSearchFinish](/docs/events/on-search-finish)
 
+파일 선택 창에서 취소하거나 닫으면 [onCancelFile](/docs/events/on-cancle-file)만 발생하고 이후 이벤트는 발생하지 않습니다.
+
 ### 이벤트별 시점 및 용도
 
 | 이벤트 | 시점 | 용도 |
 |--------|------|------|
 | [onSelectFile](/docs/events/on-select-file) | 파일 선택 시 | 파일 이름 확인, 로딩 이미지 표시 |
+| [onCancelFile](/docs/events/on-cancle-file) | 파일 선택 창에서 취소하거나 닫았을 때 | 취소 안내, 로딩 이미지 닫기 |
 | [onReceiveData](/docs/events/on-receive-data) | 서버 또는 내부 데이터 수신 직후 | 데이터 확인/가공 |
 | [onImportFinish](/docs/events/on-import-finish) | 데이터 로드 전 (onBeforeDataLoad과 같은 시점) | 업로드 데이터 검증, 오류 시 로딩 이미지 닫기 |
 | [onDataLoad](/docs/events/on-data-load) | 데이터 파싱 완료 | row 객체 접근 |

@@ -23,8 +23,8 @@ options.Cfg :{
 
 ### Read More
 
-- [Format Col](../col/format)
-- [Format Cell](../cell/format)
+- [Format Col](/docs/props/col/format)
+- [Format Cell](/docs/props/cell/format)
 
 ### Since
 

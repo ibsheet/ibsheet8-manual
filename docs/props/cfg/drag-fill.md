@@ -25,7 +25,7 @@ options.Cfg = {
 
 ### Read More
 <!--!
-- `[비공개]` [IBSheet8 Actions](../../appx/ibsheet8-actions.md)
+- `[비공개]` [IBSheet8 Actions](/docs/appx/ibsheet8-actions)
 -->
 ### Since
 

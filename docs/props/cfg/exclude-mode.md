@@ -25,7 +25,7 @@ options = {
 ```
 
 ### Read More
-- [Deleted row](../../props/row/deleted)
+- [Deleted row](/docs/props/row/deleted)
 
 ### Since
 

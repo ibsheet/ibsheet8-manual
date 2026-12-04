@@ -36,8 +36,8 @@ ROW["CLSCopyValue"] = "복사불가필드";
 
 ### Read More
 - [CanCopyPaste col](/docs/props/col/can-copy-paste)
-- [CopyCols cfg](../cfg/copy-cols)
-- [CopyEdit cfg](../cfg/copy-edit)
+- [CopyCols cfg](/docs/props/cfg/copy-cols)
+- [CopyEdit cfg](/docs/props/cfg/copy-edit)
 
 ### Since
 

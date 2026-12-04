@@ -29,7 +29,7 @@ options.Cols = [
 ### Read More
 - [Icon col](./icon)
 - [IconSrc col](./icon-src)
-- [IconWidth cell](../cell/icon-width)
+- [IconWidth cell](/docs/props/cell/icon-width)
 
 ### Since
 

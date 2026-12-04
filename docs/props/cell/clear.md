@@ -6,7 +6,7 @@
 >
 > 관계형 콤보 구성과 관련해서는 (col) [Related](/docs/props/col/related) 속성을 참고해 주세요.
 >
-> [CanEmpty](../col/can-empty) 속성에 영향을 받아 `CanEmpty: 0` 일 경우에는 Enum의 첫 번째 값으로 설정이 됩니다.
+> [CanEmpty](/docs/props/col/can-empty) 속성에 영향을 받아 `CanEmpty: 0` 일 경우에는 Enum의 첫 번째 값으로 설정이 됩니다.
 >
 > `CanEmpty: 1` 일 경우에는 빈 문자열로 설정 됩니다.
 >

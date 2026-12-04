@@ -2,7 +2,7 @@
 
 <!-- synonyms: 콤보 검색, 드롭다운 검색, Enum 필터링, 콤보 필터, 자동완성 콤보, enum filter, dropdown search, combo filter, searchable combo, filterable dropdown -->
 
-> [Enum](/docs/appx/type.md) 타입 셀을 편집 시, 드롭다운 리스트를 필터링 할 수 있는 입력란을 표시합니다.
+> [Enum](/docs/appx/type) 타입 셀을 편집 시, 드롭다운 리스트를 필터링 할 수 있는 입력란을 표시합니다.
 >
 > 해당 칸에 입력된 문자열을 포함하는 [Enum](/docs/props/col/enum)들만 드롭다운 리스트로 표시됩니다.
 >

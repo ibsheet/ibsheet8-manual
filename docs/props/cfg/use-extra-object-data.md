@@ -4,7 +4,7 @@
 
 > 조회 된 데이터에 시트에 설정한 열이 아닌 추가적인 `object` 형태의 정보가 있을 때 행 객체에 `object` 형태 그대로 저장합니다. 
 >
-> **object의 `key`가 시트의 설정된 열의 [Name](../col/name)과 동일한 경우에는 적용되지 않습니다.** 
+> **object의 `key`가 시트의 설정된 열의 [Name](/docs/props/col/name)과 동일한 경우에는 적용되지 않습니다.** 
 >
 > **따라서 시트에 표시하고자 하는 데이터에서는 적용되지 않습니다.** 
 <!-- **[JsonDataSep](./json-data-sep)과 동시에 사용하실 수 없습니다. (`UseExtraObjectData`가 먼저 적용됩니다.)** -->

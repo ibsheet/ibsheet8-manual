@@ -24,9 +24,9 @@ options.Cfg :{
 ### Read More
 
 - [CanEdit Cfg](./can-edit)
-- [CanEdit Row](../row/can-edit)
-- [CanEdit Col](../col/can-edit)
-- [CanEdit Cell](../cell/can-edit)
+- [CanEdit Row](/docs/props/row/can-edit)
+- [CanEdit Col](/docs/props/col/can-edit)
+- [CanEdit Cell](/docs/props/cell/can-edit)
 
 ### Since
 

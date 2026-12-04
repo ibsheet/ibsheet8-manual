@@ -28,9 +28,9 @@ options.Def.Row = {"AlternateClass": "alternateRow"};
 ### Read More
 - [Alternate cfg](/docs/props/cfg/alternate)
 - [AlternateColor row](/docs/props/row/alternate-color)
-- [AlternateCount cfg](../cfg/alternate-count)
-- [AlternateStart cfg](../cfg/alternate-start)
-- [AlternateType cfg](../cfg/alternate-type)
+- [AlternateCount cfg](/docs/props/cfg/alternate-count)
+- [AlternateStart cfg](/docs/props/cfg/alternate-start)
+- [AlternateType cfg](/docs/props/cfg/alternate-type)
 
 ### Since
 
